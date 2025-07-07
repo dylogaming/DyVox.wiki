@@ -1,5 +1,3 @@
-Faq page
-
 Why am I getting API key invalid?
 
 An invalid API error can be caused by a few things.
