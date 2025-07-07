@@ -17,3 +17,18 @@ Enter the text to generated
 There are 2 models, Flash & Pro. I haven't fully determined the difference between the 2 nor the use-cases for each so I recommend messing with them
 - Flash is faster, cheaper
 - Pro is more expensive but higher quality
+
+
+***
+
+
+# Storyboard
+
+Storyboards allow you to combine multiple audio files together, so you can combine various generations to make audio that you want, saving unnecessary generations
+
+You can drag audio files into the storyboard element and pressing the "Play" button at the bottom will cause join them together
+
+![GIF 7-7-2025 2-55-54 PM](https://github.com/user-attachments/assets/953b30da-fafb-446c-8582-6bf8eab9c9d0)
+
+
+## 
