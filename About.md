@@ -1,4 +1,4 @@
-DyVox is built from the preset voices provided by Google. 
+DyVox is built from the Gemini AI models from Google. 
 
 It was created and is owned by DYLO Gaming LLC.
 
