@@ -30,5 +30,6 @@ You can drag audio files into the storyboard element and pressing the "Play" but
 
 ![GIF 7-7-2025 2-55-54 PM](https://github.com/user-attachments/assets/953b30da-fafb-446c-8582-6bf8eab9c9d0)
 
+Elements with no audio files will act as silent moments where you can specify the duration
 
 ## 
