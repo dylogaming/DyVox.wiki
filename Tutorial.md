@@ -3,6 +3,9 @@
 ## Voice
 Choose the voice from the drop-down. You can preview each voice and quickly select between them
 
+![GIF 7-7-2025 2-59-01 PM](https://github.com/user-attachments/assets/e3a58299-306c-4bec-bc58-bfee26b10365)
+
+
 ## Style
 Define the style in which the text will be spoken
 - There are a few presets I have made that have produced decent results
